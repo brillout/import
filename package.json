@@ -1,6 +1,6 @@
 {
   "name": "@brillout/import",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "repository": "https://github.com/brillout/import",
   "dependencies": {},
   "types": "./dist/esm/index.d.ts",
